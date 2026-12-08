@@ -4,8 +4,8 @@
       data-namespace-typo3-fluid="true"
 >
 
-<f:asset.css identifier="translatr-language-filter" href="{f:uri.resource(path: 'Styles/LanguageFilter.css', extensionName: 'Translatr')}"/>
-<f:asset.script identifier="translatr-language-filter" src="{f:uri.resource(path: 'JavaScript/LanguageFilter.js', extensionName: 'Translatr')}" defer="true"/>
+<f:asset.css identifier="translatr-language-filter" href="EXT:translatr/Resources/Public/Styles/LanguageFilter.css"/>
+<f:asset.script identifier="translatr-language-filter" src="EXT:translatr/Resources/Public/JavaScript/LanguageFilter.js" defer="true"/>
 
 <f:form action="index" object="{demand}" class="js-translatr-form" name="demand" method="post">
     <input type="hidden" name="id" value="{id}">
@@ -65,7 +65,7 @@ tx_translatr {
                                 </div>
                                 <div class="translatr-language-options">
                                     <f:for each="{languages}" as="languageLabel" key="languageCode" iteration="iterator">
-                                        <label class="translatr-language-option" data-language-option>
+                                        <label class="translatr-language-option form-check" data-language-option>
                                             <f:form.checkbox property="languages" value="{languageCode}" multiple="1"
                                                              class="form-check-input" id="translatr-language-{iterator.index}"/>
                                             <span data-language-name>{languageLabel}</span>
